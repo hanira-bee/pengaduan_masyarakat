@@ -21,7 +21,7 @@ return new class extends Migration
             $table->string('lokasi');
             $table->enum('kategori', ['fasilitas_rusak', 'jalan_rusak', 'kebersihan', 'lainnya']);
             $table->text('deskripsi');
-            $table->string('lampiran');
+            $table->string('lampiran')->nullable();
             $table->timestamps();
             
             $table->foreign('admin_id')->references('id')->on('admins')->onDelete('cascade');
