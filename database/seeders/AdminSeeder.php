@@ -32,5 +32,11 @@ class AdminSeeder extends Seeder
             "email" => "admin3@gmail.com",
             "password" => Hash::make("admin789")
         ]);
+
+        Admin::create([
+            "nama" => "Banyu ADM",
+            "email" => "superadmin@gmail.com",
+            "password" => Hash::make("admin111")
+        ]);
     }
 }
