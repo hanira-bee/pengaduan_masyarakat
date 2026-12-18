@@ -1,6 +1,5 @@
 <?php
 
-use App\Http\Controllers\AdminController;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\PengaduanController;
 use Illuminate\Support\Facades\Route;
@@ -15,8 +14,8 @@ Route::post('/loginAdmin', [AuthController::class, 'loginAdmin'])->name('loginAd
 Route::post('/logout', [AuthController::class, 'logout'])->name('logout');
 
 // dashboard [tampilan data, edit, update, hapus]
-Route::get('/dashboard', [AdminController::class, 'dashboard'])->name('dashboard');
-Route::get('/dashboard/{pengaduan}/edit', [AdminController::class, 'edit'])->name('dashboard.edit');
-Route::put('/dashboard/{pengaduan}', [AdminController::class, 'update'])->name('dashboard.update');
-Route::delete('/dashboard/{pengaduan}', [AdminController::class, 'destroy'])->name('dashboard.destroy');
+Route::get('/dashboard', [PengaduanController::class, 'dashboard'])->name('dashboard');
+Route::get('/dashboard/{pengaduan}/edit', [PengaduanController::class, 'edit'])->name('dashboard.edit');
+Route::put('/dashboard/{pengaduan}', [PengaduanController::class, 'update'])->name('dashboard.update');
+Route::delete('/dashboard/{pengaduan}', [PengaduanController::class, 'destroy'])->name('dashboard.destroy');
 
