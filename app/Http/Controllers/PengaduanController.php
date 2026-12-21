@@ -51,17 +51,17 @@ class PengaduanController extends Controller
         return redirect('/')->with('success', 'Pengaduan anda berhasil disimpan.');
     }
 
-     public function dashboard()
+     public function pengaduan()
     {
         $pengaduan = Pengaduan::with('admin')->get();
-        return view('dashboard', compact('pengaduan'));
+        return view('pengaduan', compact('pengaduan'));
     }
 
      public function edit(String $id)
     {
         $admins = Admin::all();
         $pengaduans = Pengaduan::find($id);
-        return view('dashboard.edit', compact('admins', 'pengaduans'));
+        return view('pengaduan.edit', compact('admins', 'pengaduans'));
     }
 
     public function update(Request $request, Pengaduan $pengaduan)
@@ -102,7 +102,7 @@ class PengaduanController extends Controller
             'lampiran' => $lampiranName,
         ]);
 
-        return redirect('dashboard')->with('success', 'Pengaduan berhasil diperbarui.');
+        return redirect('pengaduan')->with('success', 'Pengaduan berhasil diperbarui.');
     }
 
     public function destroy(String $id)
@@ -115,6 +115,6 @@ class PengaduanController extends Controller
 
         $pengaduan->delete();
 
-        return redirect()->route('dashboard')->with('success', 'Data Pengaduan berhasil dihapus');
+        return redirect()->route('pengaduan')->with('success', 'Data Pengaduan berhasil dihapus');
     }
 }

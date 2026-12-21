@@ -53,9 +53,9 @@
                                     <td> {{ $item->admin->nama ?? 'Belum di proses' }}</td>
                                     <td>
                                         <div>
-                                            <a href="{{ route('dashboard.edit', $item->id) }}"
+                                            <a href="{{ route('pengaduan.edit', $item->id) }}"
                                                 class="btn btn-warning mb-2">edit</a>
-                                            <form action="{{ route('dashboard.destroy', $item->id) }}" method="POST"
+                                            <form action="{{ route('pengaduan.destroy', $item->id) }}" method="POST"
                                                 onsubmit="return confirm('Yakin ingin menghapus data ini?')">
 
                                                 @csrf

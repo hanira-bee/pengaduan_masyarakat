@@ -32,7 +32,7 @@
                         </div>
                     @endif
 
-                    <form action="{{ route('dashboard.update', $pengaduans->id) }}" method="POST" enctype="multipart/form-data">
+                    <form action="{{ route('pengaduan.update', $pengaduans->id) }}" method="POST" enctype="multipart/form-data">
                         @csrf
                         @method('PUT')
 
@@ -122,7 +122,7 @@
                         </div>
 
                         <div class="my-2 d-flex justify-content-between">
-                            <a href="{{ route('dashboard') }}" class="btn btn-secondary">Kembali</a>
+                            <a href="{{ route('pengaduan') }}" class="btn btn-secondary">Kembali</a>
                             <button class="btn btn-primary" type="submit">Simpan Data</button>
                         </div>
                     </form>

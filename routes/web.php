@@ -12,11 +12,11 @@ Route::post('/logout', [AuthController::class, 'logout'])->name('logout');
 
 // pengaduan
 Route::get('/', [PengaduanController::class, 'index'])->name('index');
+Route::get('/pengaduan', [PengaduanController::class, 'pengaduan'])->name('pengaduan');
 Route::post('/pengaduan/store', [PengaduanController::class, 'store'])->name('pengaduan.store');
-Route::get('/pengaduan', [PengaduanController::class, 'dashboard'])->name('dashboard');
-Route::get('/pengaduan/{pengaduan}/edit', [PengaduanController::class, 'edit'])->name('dashboard.edit');
-Route::put('/pengaduan/{pengaduan}', [PengaduanController::class, 'update'])->name('dashboard.update');
-Route::delete('/pengaduan/{pengaduan}', [PengaduanController::class, 'destroy'])->name('dashboard.destroy');
+Route::get('/pengaduan/{pengaduan}/edit', [PengaduanController::class, 'edit'])->name('pengaduan.edit');
+Route::put('/pengaduan/{pengaduan}', [PengaduanController::class, 'update'])->name('pengaduan.update');
+Route::delete('/pengaduan/{pengaduan}', [PengaduanController::class, 'destroy'])->name('pengaduan.destroy');
 
 // admin
 Route::get('/admins/index', [AdminController::class, 'admin'])->name('admin.index');
