@@ -28,7 +28,7 @@ class AuthController extends Controller
 
             // cek apakah superadmin
             if (Auth::user()->email == 'superadmin@gmail.com') {
-                return redirect()->intended('/dashboard/admin/index');
+                return redirect()->intended('/admins/index');
             }
 
             return redirect()->intended('/dashboard');
