@@ -31,7 +31,7 @@ class AuthController extends Controller
                 return redirect()->intended('/admins/index');
             }
 
-            return redirect()->intended('/dashboard');
+            return redirect()->intended('/pengaduan');
         }
 
         return back()->withErrors(['email' => 'Email atau password salah']);
