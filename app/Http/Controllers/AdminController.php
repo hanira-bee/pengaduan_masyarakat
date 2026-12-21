@@ -14,12 +14,12 @@ class AdminController extends Controller
     public function admin()
     {
         $admin = Admin::get();
-        return view('dashboard.admin.index', compact('admin'));
+        return view('admin.index', compact('admin'));
     }
 
     public function create()
     {
-        return view('dashboard.admin.create');
+        return view('admin.create');
     }
 
     public function store(Request $request)
@@ -42,7 +42,7 @@ class AdminController extends Controller
     public function edit(String $id)
     {
         $admins = Admin::find($id);
-        return view('dashboard.admin.edit', compact('admins'));
+        return view('admin.edit', compact('admins'));
     }
 
     public function update(Request $request, Admin $admin)

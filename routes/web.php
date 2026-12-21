@@ -21,9 +21,9 @@ Route::put('/dashboard/{pengaduan}', [PengaduanController::class, 'update'])->na
 Route::delete('/dashboard/{pengaduan}', [PengaduanController::class, 'destroy'])->name('dashboard.destroy');
 
 // kelola admin
-Route::get('/dashboard/admin/index', [AdminController::class, 'admin'])->name('admin.index');
-Route::get('/dashboard/admin/create', [AdminController::class, 'create'])->name('admin.create');
-Route::post('/dashboard/admin/store', [AdminController::class, 'store'])->name('admin.store');
-Route::get('/dashboard/admin/{admin}/edit', [AdminController::class, 'edit'])->name('admin.edit');
-Route::put('/dashboard/admin/{admin}', [AdminController::class, 'update'])->name('admin.update');
-Route::delete('/dashboard/admin/{admin}', [AdminController::class, 'destroy'])->name('admin.destroy');
+Route::get('/admins/index', [AdminController::class, 'admin'])->name('admin.index');
+Route::get('/admins/create', [AdminController::class, 'create'])->name('admin.create');
+Route::post('/admins/store', [AdminController::class, 'store'])->name('admin.store');
+Route::get('/admins/{admin}/edit', [AdminController::class, 'edit'])->name('admin.edit');
+Route::put('/admins/{admin}', [AdminController::class, 'update'])->name('admin.update');
+Route::delete('/admins/{admin}', [AdminController::class, 'destroy'])->name('admin.destroy');
